@@ -1,0 +1,36 @@
+# --- Environnements et secrets ---------------------------------------------
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# --- Python ------------------------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Données d'exécution du backend (tâches, cache des lots, sorties) -------
+backend/data/
+
+# --- Node.js / Next.js ---------------------------------------------------------
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo
+
+# --- Journaux, sauvegardes, fichiers temporaires ---------------------------
+*.log
+*.tmp
+*.bak
+.tmp*/
+.DS_Store
+Thumbs.db
+desktop.ini
